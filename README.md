@@ -20,7 +20,7 @@
 
 Landing page for a video course by Alexander Budiyansky about living in Northern Cyprus and investing in property there. Freelance project.
 
-Site language: Russian.
+Site language: English.
 
 ## Pages
 
