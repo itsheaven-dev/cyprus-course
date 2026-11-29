@@ -1,35 +1,17 @@
-# 🌴 Cyprus Course Landing Page
+# Northern Cyprus course
 
-A responsive promotional landing page for a video course about Northern Cyprus, relocation, and real estate investment.
+Landing page for a video course by Alexander Budiyansky about moving to Northern Cyprus and buying property there. Freelance project.
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+Live: https://itsheaven-dev.github.io/cyprus-course/
 
-⚡ Responsive Design • Landing Page • Animations • Vanilla JavaScript
+## Pages
 
----
+- Single page
 
-### About
+## Stack
 
-This project was created as a freelance order for Alexander Budiyansky.
+HTML, CSS, JavaScript
 
-The website presents a video guide about life in Northern Cyprus, relocation, and real estate investment. It includes promotional sections, course information, author introduction, image gallery, animations, and responsive layouts for different screen sizes.
+## Run locally
 
-### Tech Stack
-
-- HTML5
-- CSS3
-- Vanilla JavaScript
-- Animate.css
-- WOW.js
-
-### Features
-
-- Responsive layout
-- Animated sections
-- Automatic image slider
-- Custom typography
-- Mobile adaptation
-- Promotional course sections
-- Image gallery
+Static site, no build step. Open `index.html` in a browser.
