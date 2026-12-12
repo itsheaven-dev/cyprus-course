@@ -1,0 +1,7 @@
+# GitHub Linguist language statistics
+*.html linguist-detectable=false
+*.htm linguist-detectable=false
+*.css linguist-detectable=false
+*.scss linguist-detectable=false
+*.php linguist-language=PHP
+*.js linguist-language=JavaScript
